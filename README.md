@@ -1,4 +1,3 @@
-```
 # IoT RPL Blackhole Attack & Security Analysis
 
 A comprehensive simulation and security analysis of dynamic Blackhole attacks in Low-Power and Lossy Networks (LLNs) using **Contiki-NG**, **Cooja**, and **IPv6/6LoWPAN** stack.
@@ -68,7 +67,7 @@ Verify if the virtual IoT network is reachable from your physical Mac:
 # Ping the Border Router from Mac Terminal
 ping6 fd00::208:8:8:8
 ```
-**Web Visualizer:** Open `http://[fd00::208:8:8:8]/` in your browser to see the live Neighbor Table and Routing Links.
+**Web UI**: http://[fd00::208:8:8:8]/
 
 ### 2. Malicious Behavior Detection
 Monitor the **Mote Output** to witness the attack transition:
@@ -94,5 +93,3 @@ The project implements a custom logging framework to simulate IoT memory constra
 | `simulation_script.js` | JS | Logic for timed command injection. |
 
 ---
-
-```
